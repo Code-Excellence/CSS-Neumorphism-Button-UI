@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e0e0e0;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Neomorphic-button {
+  background-color: #e0e0e0;
+  color: #222;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 8px 8px 16px #bebebe,
+    -8px -8px 16px #ffff;
+  padding: 20px 40px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.Neomorphic-button:active {
+  box-shadow: inset 6px 6px 10px #bebebe,
+    inset -6px -6px 10px #ffff;
+}
+
+.neumorphic-button:focus-visible {
+  outline: 2px solid #555555;
+  outline-offset: 4px;
+}
